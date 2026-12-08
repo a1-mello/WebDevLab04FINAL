@@ -326,7 +326,7 @@ with tab2:
         with col4:
             if details["causes"] != "":
                 st.subheader("Causes")
-                with st.expander("What causes this this?"):
+                with st.expander("What causes this?"):
                     st.markdown(details["causes"], unsafe_allow_html=True)
         with col5:
             if details["prevention"] != "":
