@@ -218,7 +218,7 @@ def image_path(name):
     return base + ".png"  # Default to .png if no file exists
 
 #SECTION 3: USER INPUTS
-st.title("Disease Finder")
+st.title("Medical Data")
 
 tab1, tab2, tab3 = st.tabs(["Overview", "Explore by Body System", "Symptom Search"]) 
 
