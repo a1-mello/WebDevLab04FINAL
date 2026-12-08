@@ -355,7 +355,7 @@ if prompt:
                 if part.part_kind == "tool-return":
                     tool_results.append({"tool": part.tool_name, "result": part.content})
     except Exception :
-        reply = "Sorry, something went wrong. DEBUG: " + str(error)   # TEMPORARY
+        reply = "Sorry, something went wrong. Please try again in a minute"  
         steps = []
         tool_results = []
     with st.chat_message("assistant"):
